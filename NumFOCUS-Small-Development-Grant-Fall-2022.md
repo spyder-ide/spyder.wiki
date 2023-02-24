@@ -25,13 +25,9 @@ With this proposal we aim to fund Juan Bautista-Rojas, a recently joined junior 
 
 Notes:
 
-[1] Spyder ux-improvements repository:
+[1] Spyder ux-improvements repository: [https://github.com/spyder-ide/ux-improvements](https://github.com/spyder-ide/ux-improvements) 
 
-[https://github.com/spyder-ide/ux-improvements](https://github.com/spyder-ide/ux-improvements) 
-
-[2] Spyder ux-improvements repository issue ready for implementation:
-
-[https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aopen+is%3Aissue+label%3Aready-for-implementation](https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aopen+is%3Aissue+label%3Aready-for-implementation) 
+[2] Spyder ux-improvements repository issue ready for implementation: [https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aopen+is%3Aissue+label%3Aready-for-implementation](https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aopen+is%3Aissue+label%3Aready-for-implementation) 
 
 [3] [https://github.com/spyder-ide/ux-improvements/issues/10](https://github.com/spyder-ide/ux-improvements/issues/10)
 
@@ -53,9 +49,7 @@ Notes:
 
 [12] [https://github.com/spyder-ide/ux-improvements/issues/31](https://github.com/spyder-ide/ux-improvements/issues/31)
 
-[13] Improving the Spyder IDE installation experience (previously awarded grant)
-
-[https://github.com/spyder-ide/spyder/wiki/NumFOCUS-Small-Development-Grant-Spring-2022#improving-the-spyder-ide-installation-and-usage-experience](https://github.com/spyder-ide/spyder/wiki/NumFOCUS-Small-Development-Grant-Spring-2022#improving-the-spyder-ide-installation-and-usage-experience) 
+[13] Improving the Spyder IDE installation experience (previously awarded grant) [https://github.com/spyder-ide/spyder/wiki/NumFOCUS-Small-Development-Grant-Spring-2022#improving-the-spyder-ide-installation-and-usage-experience](https://github.com/spyder-ide/spyder/wiki/NumFOCUS-Small-Development-Grant-Spring-2022#improving-the-spyder-ide-installation-and-usage-experience) 
 
 ## **Benefit to Project/Community**
 
@@ -67,10 +61,8 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 
 ## **References**
 
-* Spyder IDE on Github: \
-[https://github.com/spyder-ide/spyder](https://github.com/spyder-ide/spyder)
-* Spyder ux-improvements issues: 
-* [https://github.com/spyder-ide/ux-improvements/issues](https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aissue+is%3Aclosed)
+* Spyder IDE on Github: [https://github.com/spyder-ide/spyder](https://github.com/spyder-ide/spyder)
+* Spyder ux-improvements issues: [https://github.com/spyder-ide/ux-improvements/issues](https://github.com/spyder-ide/ux-improvements/issues?q=is%3Aissue+is%3Aclosed)
 
 ## **Timeline of Deliverables**
 
