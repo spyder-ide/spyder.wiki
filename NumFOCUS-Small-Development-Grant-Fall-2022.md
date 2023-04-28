@@ -83,7 +83,7 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
     * Remove the old Spyder 2 icon set.
     * Use a default set of fonts for the interface.
 
-## **Project Team:**
+## **Project Team**
 
 * Juan Bautista-Rojas (Spyder junior developer to be funded) - @jsbautista
 * Daniel Althviz-Moré (core developer, main reviewer) - @dalthviz
