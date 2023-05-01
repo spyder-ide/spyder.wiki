@@ -94,27 +94,27 @@ For these instructions, we assume that you have `mamba` installed.
        $ cd /path/to/spyder/installers-conda
        $ mamba create -n spy-inst python=<PYVER>
        $ mamba activate spy-inst
-       $ mamba env update build-environment.yml
+       (spy-inst) $ mamba env update --file build-environment.yml
 
 1. Build `spyder`, `python-lsp-server`, `qtconsole`, and `spyder-kernels` conda packages.
 
-       $ python build_conda_pkgs.py [options]
+       (spy-inst) $ python build_conda_pkgs.py [options]
 
    Available options are listed by executing with the `--help` option.
 
 1. (Optional) Create a keychain for codesigning the macOS package installer. This step is required if you want to notarize the macOS installer.
 
-       $ ./certkeychain.sh CERT_PWD APP_CERT INST_CERT
+       (spy-inst) $ ./certkeychain.sh CERT_PWD APP_CERT INST_CERT
 
    This creates a keychain containing the provided Developer ID Application and Developer ID Installer certificates (base64 encoded).
    These certificates should be encrypted with the same password, also provided as argument.
    XCode's `codesign` command is shadowed by one in the `spy-inst` environment; this is fixed as follows.
 
-       $ _codesign=$(which codesign) && [[ $_codesign =~ ${CONDA_PREFIX}.* ]] && mv $_codesign ${_codesign}.bak
+       (spy-inst) $ _codesign=$(which codesign) && [[ $_codesign =~ ${CONDA_PREFIX}.* ]] && mv $_codesign ${_codesign}.bak
 
 1. Build the installer.
 
-       $ python build_installers.py [options]
+       (spy-inst) $ python build_installers.py [options]
 
    Available options are listed by executing with the `--help` option.
 
@@ -123,7 +123,7 @@ For these instructions, we assume that you have `mamba` installed.
 
 1. (Optional) Notarize the macOS package installer. A Developer ID Installer certificate is required and codesigning in the previous step is also required.
 
-       $ ./notarize.sh dist/spyder-<version>-macOS-<arch>.pkg
+       (spy-inst) $ ./notarize.sh dist/spyder-<version>-macOS-<arch>.pkg
 
 # Developing with the Conda-based Spyder Installer
 
@@ -135,14 +135,13 @@ This allows changing Spyder source code and simply restarting Spyder in order to
 
 Following are instructions for doing this.
 
-1. If you have Spyder installed already as a standalone application (any flavor), and you don't want it clobbered, then rename Spyder.app to Spyder.bak.app (macOS) or something for Windows or something for Linux.
-1. If a conda environment from a conda-based installer does not already exist, follow the instruction above to install the conda-based Spyder standalone application.
+1. If a conda environment from a conda-based installer does not already exist, follow the instruction above to install the conda-based Spyder standalone application. If you have Spyder already installed as a standalone application that is not conda-based, and you don't want it clobbered, then rename Spyder.app to Spyder.bak.app (macOS) or something for Windows or something for Linux.
 1. Create a local clone of your forked Spyder repository, if you do not already have one.
 1. Install Spyder and subrepos from source into the conda-based Spyder runtime environment. For example, for Spyder 6.x installed for the user, do the following.
    <details><summary>Windows</summary>
 
        $ cd C:\path\to\spyder
-       $ mamba run --live-stream -p %HOME%\AppData\spyder-6\envs\spyder-rt pythno install_dev_repos.py
+       $ mamba run --live-stream -p %HOME%\AppData\spyder-6\envs\spyder-rt python install_dev_repos.py
    </details>
    <details><summary>macOS</summary>
 
