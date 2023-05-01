@@ -3,7 +3,7 @@ But now we are pivoting toward conda-based installers in order to provide new fe
 
 The new, conda-based, standalone application installer will create an isolated conda environment with a tightly integrated Spyder application.
 The standalone application will continue to be fully integrated into the operating system, but this new paradigm will provide several advantages over the previous standalone applications.
-- An isolated conda environment and tightly integrated Spyder application lays the foundation for power features (such as installing/uninstalling plugins) that simply were not possible with the previous standalone applications.
+- An isolated, dedicated Spyder runtime conda environment lays the foundation for power features (such as installing/uninstalling plugins) that simply were not possible with the previous standalone applications.
 - This new paradigm allows us to harmonize Spyder's standalone application across platforms, including Linux!
 - New features, such as Python environment and package management, will be much easier to implement.
 
