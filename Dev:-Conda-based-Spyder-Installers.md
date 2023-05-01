@@ -1,5 +1,5 @@
 The Spyder team has been releasing standalone applications for macOS and Windows since version 4.2.0.
-But now we are pivoting toward conda-based installers in order to provide new features and provide a uniform installation experience across platforms.
+But for version 6.0 we are pivoting to a conda-based installer in order to provide new features and provide a uniform installation experience across platforms.
 
 The new, conda-based, standalone application installer will create an isolated conda environment with a tightly integrated Spyder application.
 The standalone application will continue to be fully integrated into the operating system, but this new paradigm will provide several advantages over the previous standalone applications.
