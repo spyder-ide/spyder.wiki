@@ -91,39 +91,39 @@ For these instructions, we assume that you have `mamba` installed.
 
 1. Open a command-line session and change directory to the conda-based installer directory of the Spyder repository, create the environment with the desired Python version, and install the reqiured packages for the build environment.
 
-    $ cd /path/to/spyder/installers-conda
-    $ mamba create -n spy-inst python=<PYVER>
-    $ mamba activate spy-inst
-    $ mamba env update build-environment.yml
+       $ cd /path/to/spyder/installers-conda
+       $ mamba create -n spy-inst python=<PYVER>
+       $ mamba activate spy-inst
+       $ mamba env update build-environment.yml
 
 1. Build `spyder`, `python-lsp-server`, `qtconsole`, and `spyder-kernels` conda packages.
 
-    $ python build_conda_pkgs.py [options]
+       $ python build_conda_pkgs.py [options]
 
-  Available options are listed by executing with the `--help` option.
+   Available options are listed by executing with the `--help` option.
 
-1. (Optional) Create a keychain for codesigning the macOS package installer.
+1. (Optional) Create a keychain for codesigning the macOS package installer. This step is required if you want to notarize the macOS installer.
 
-    $ ./certkeychain.sh CERT_PWD APP_CERT INST_CERT
+       $ ./certkeychain.sh CERT_PWD APP_CERT INST_CERT
 
-  This creates a keychain containing the provided Developer ID Application and Developer ID Installer certificates (base64 encoded).
-  These certificates should be encrypted with the same password, also provided as argument.
-  XCode's `codesign` command is shadowed by one in the `spy-inst` environment; this is fixed as follows.
+   This creates a keychain containing the provided Developer ID Application and Developer ID Installer certificates (base64 encoded).
+   These certificates should be encrypted with the same password, also provided as argument.
+   XCode's `codesign` command is shadowed by one in the `spy-inst` environment; this is fixed as follows.
 
-    $ _codesign=$(which codesign) && [[ $_codesign =~ ${CONDA_PREFIX}.* ]] && mv $_codesign ${_codesign}.bak
+       $ _codesign=$(which codesign) && [[ $_codesign =~ ${CONDA_PREFIX}.* ]] && mv $_codesign ${_codesign}.bak
 
 1. Build the installer.
 
-    $ python build_installers.py [options]
+       $ python build_installers.py [options]
 
-  Available options are listed by executing with the `--help` option.
-  On macOS, codesigning is accomplished with the option `--cert-id=CERTID`, with the appropriate certificate identification (Developer ID Application certificate is required).
+   Available options are listed by executing with the `--help` option.
 
-1. (Optional) Notarize the macOS package installer.
+   On macOS, codesigning is accomplished with the option `--cert-id=CERTID`, and the appropriate certificate identification (Developer ID Application certificate is required).
+   This option is required if you want to notarize the macOS installer.
 
-    $ ./notarize.sh dist/spyder-<version>-macOS-<arch>.pkg
+1. (Optional) Notarize the macOS package installer. A Developer ID Installer certificate is required and codesigning in the previous step is also required.
 
-  Note that to notarize the package installer a Developer ID Installer certificate is required and codesigning in the previous step is also required.
+       $ ./notarize.sh dist/spyder-<version>-macOS-<arch>.pkg
 
 # Developing with the Conda-based Spyder Installer
 
