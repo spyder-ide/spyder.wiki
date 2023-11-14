@@ -26,32 +26,32 @@ The Kite provider, originally implemented as part of the source code of the Spyd
         * 📁Light
     * 📁parsing
         * 📁tests
-            * 📄 ___init__.py_
-            * 📄_test_parsing.py_
-        * 📄___init__.py_
+            * 📄 _\_\_init\_\_.py_
+            * 📄 _test_parsing.py_
+        * 📄 _\_\_init\_\_.py_
     * 📁providers
-        * 📄___init__.py_
-        * 📄_document.py_
+        * 📄 _\_\_init\_\_.py_
+        * 📄 __document.py__
     * 📁utils
         * 📁tests
-            * 📄___init__.py_
-        * 📄___init__.py_
-        * 📄_status.py_
+            * 📄 _\_\_init\_\_.py_
+        * 📄 _\_\_init\_\_.py_
+        * 📄 _status.py_
     * 📁widgets
-        * 📄___init__.py_
-        * 📄_status.py_
-    * 📄___init__.py_
-    * 📄_client.py_
-    * 📄_decorators.py_
-    * 📄_provider.py_
+        * 📄 _\_\_init\_\_.py_
+        * 📄 _status.py_
+    * 📄 _\_\_init\_\_.py_
+    * 📄 _client.py_
+    * 📄 _decorators.py_
+    * 📄 _provider.py_
 * 📁requirements
-    * 📄_conda.txt_
-    * 📄_tests.txt_
-* 📄_CHANGELOG.md_
-* 📄_LICENSE_
-* 📄_NOTICE.txt_
-* 📄_README.md_
-* 📄_pyproject.toml_
+    * 📄 _conda.txt_
+    * 📄 _tests.txt_
+* 📄 _CHANGELOG.md_
+* 📄 _LICENSE_
+* 📄 _NOTICE.txt_
+* 📄 _README.md_
+* 📄 _pyproject.toml_
 
 **_NOTE: The Kite service is now unsupported so the related provider code is available for demonstration purposes only._**
 
