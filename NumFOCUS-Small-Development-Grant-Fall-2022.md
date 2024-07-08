@@ -91,4 +91,9 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 
 ## **Results**
 
-*
+As planned in the proposal, we achieved the addition of several changes to Spyder UI/UX. From defining and implementing a new style for panes tabs, to adding a new console menu entry to launch consoles from a specific Python interpreter. Also, we restarted the discussions around Spyder UI/UX decisions and ideas. All the work done in the proposal was included as part of the Spyder 6.0.0 alpha releases (alpha1: https://github.com/spyder-ide/spyder/releases/tag/v6.0.0a1 - and alpha2: https://github.com/spyder-ide/spyder/releases/tag/v6.0.0a2). Particulary, the following PRs can be mentioned:
+
+* [PR: Add clarifying message to several empty panes by jsbautista · Pull Request #20767 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20767)
+* [PR: Add menu to use specific environment interpreter for a new console instance by jsbautista · Pull Request #20421 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20421)
+* [PR: Improve cells support in the Editor by jsbautista · Pull Request #20509 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20509)
+
