@@ -76,4 +76,12 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 
 ## **Results**
 
-*
+As part of this proposal we were able to:
+
+* Do a code refactor for the Kite code present inside Spyder main repository and repurpose it in a external repository as an example of how to structure a external completion provider as well enable it usage as an external provider for Spyder 6+: https://github.com/spyder-ide/kite-provider
+
+* A new wiki page was created as an initial documentation for the current Spyder Completion API and ways to extend Spyder completion functionality with it using as an example the newly defined Kite provider: https://github.com/spyder-ide/spyder/wiki/Dev:-SpyderCompletionProvider-API
+
+* Creation and release of an external completion provider for Spyder using Langchain and OpenAI models: https://github.com/spyder-ide/langchain-provider
+
+* General review of the Spyder completion API and related functionality available. Elements that will need to be worked on in the future to support AI code assitants like Copilot or TabNine were defined. Discussions and ideas at https://github.com/spyder-ide/spyder/issues/20632#issuecomment-1952561607 and https://github.com/spyder-ide/spyder/issues/11326#issuecomment-1953060149
