@@ -88,3 +88,7 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 * Juan Bautista-Rojas (Spyder junior developer to be funded) - @jsbautista
 * Daniel Althviz-Moré (core developer, main reviewer) - @dalthviz
 * Spyder volunteer contributors interested in the project
+
+## **Results**
+
+*
