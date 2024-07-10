@@ -78,10 +78,19 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 
 As part of this proposal we were able to:
 
-* Do a code refactor for the Kite code present inside Spyder main repository and repurpose it in a external repository as an example of how to structure a external completion provider as well enable it usage as an external provider for Spyder 6+: https://github.com/spyder-ide/kite-provider
+* Do a code refactor for the Kite code present inside Spyder main repository and repurpose it in a [external repository](https://github.com/spyder-ide/kite-provider) as an example of how to structure a external completion provider as well enable it usage as an external provider for Spyder 6+
 
-* A new wiki page was created as an initial documentation for the current Spyder Completion API and ways to extend Spyder completion functionality with it using as an example the newly defined Kite provider: https://github.com/spyder-ide/spyder/wiki/Dev:-SpyderCompletionProvider-API
+  ![275571076-d5142856-0d18-410f-b739-196d704ab648](https://github.com/spyder-ide/spyder/assets/16781833/64757a79-763b-42ad-b499-63a158b5ba53)
 
-* Creation and release of an external completion provider for Spyder using Langchain and OpenAI models: https://github.com/spyder-ide/langchain-provider
+* [A new wiki page was created](https://github.com/spyder-ide/spyder/wiki/Dev:-SpyderCompletionProvider-API) as an initial documentation for the current Spyder Completion API and ways to extend Spyder completion functionality with it using as an example the newly defined Kite provider
 
-* General review of the Spyder completion API and related functionality available. Elements that will need to be worked on in the future to support AI code assitants like Copilot or TabNine were defined. Discussions and ideas at https://github.com/spyder-ide/spyder/issues/20632#issuecomment-1952561607 and https://github.com/spyder-ide/spyder/issues/11326#issuecomment-1953060149
+  ![imagen](https://github.com/spyder-ide/spyder/assets/16781833/25ce9122-f474-4792-ad05-763f37228b63)
+
+* Creation and release of an [external completion provider for Spyder using Langchain and OpenAI models](https://github.com/spyder-ide/langchain-provider)
+
+  ![langchain-provider](https://github.com/spyder-ide/spyder/assets/16781833/3d9b4c8c-4ab4-41c0-84b4-bab0c00271bb)
+
+* General review of the Spyder completion API and related functionality available. Elements that will need to be worked on in the future to support AI code assitants like Copilot or Tabnine were defined. Some of issues with discussions and ideas:
+
+  * [Can you add an AI code helper like Tabnine or Copilot to Spyder?](https://github.com/spyder-ide/spyder/issues/20632#issuecomment-1952561607)
+  * [Provide API to add a new language to the LSP service](https://github.com/spyder-ide/spyder/issues/11326#issuecomment-1953060149)
