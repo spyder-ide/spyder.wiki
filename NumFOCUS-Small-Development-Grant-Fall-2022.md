@@ -94,9 +94,30 @@ A major benefit to the Spyder project itself will be that Juan Bautista-Rojas, c
 As planned in the proposal, we achieved the addition of several changes to Spyder UI/UX. From defining and implementing a new style for panes tabs, to adding a new console menu entry to launch consoles from a specific Python interpreter. Also, we restarted the discussions around Spyder UI/UX decisions and ideas. All the work done in the proposal was included as part of the Spyder 6.0.0 alpha releases ([Spyder 6.0.0a1](https://github.com/spyder-ide/spyder/releases/tag/v6.0.0a1) and [Spyder 6.0.0.a2](https://github.com/spyder-ide/spyder/releases/tag/v6.0.0a2)). Particulary, the following PRs can be mentioned:
 
 * [PR: Add menu to use specific environment interpreter for a new console instance by jsbautista · Pull Request #20421 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20421)
+  
+  ||||
+  |-|-|-|
+  |![232142778-7a655c31-5bb4-4f6e-9881-a6ce15fa4852](https://github.com/spyder-ide/spyder/assets/16781833/a7b4d8b7-8a51-4c6b-a3e4-3b000f28caa8)|![232142890-d745a54c-9348-42c9-8c5a-e887f01e934e](https://github.com/spyder-ide/spyder/assets/16781833/46a5e0b2-743a-4abf-a33f-f51193838b1c)|![232143361-481078a8-bc85-4ce2-9e4b-c24c929f56cd](https://github.com/spyder-ide/spyder/assets/16781833/89fa447d-af27-440b-9107-cb213c30fdd0)|
+
 * [PR: Add clarifying message to several empty panes by jsbautista · Pull Request #20767 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20767)
+
+  ![248408834-8820a0a0-afc8-4f17-bfe3-d8f1acb3a4bf](https://github.com/spyder-ide/spyder/assets/16781833/0a87f51b-7de7-4198-a43f-c12c62263cbe)
+
 * [PR: Improve cells support in the Editor by jsbautista · Pull Request #20509 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20509)
+
+  ![223617788-f07b1f4e-2dae-47d8-b49e-cc4624cc6582](https://github.com/spyder-ide/spyder/assets/16781833/0745206f-74eb-4b71-a603-8caf23f32ca5)
+
 * [PR: Improve Variable Explorer UX by jsbautista · Pull Request #20868 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20868)
+
+  ![236894777-4e666038-1819-4602-bacf-ee2c1ca85d03](https://github.com/spyder-ide/spyder/assets/16781833/0e87b01d-c81a-40d7-a1bf-3c94465dbc60)
+
 * [PR: Remove Spyder 2 icon set because it's incomplete by jsbautista · Pull Request #20997 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20997)
 * [PR: Improve style of dockwidget tabbars (UI) by ccordoba12 · Pull Request #21133 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/21133)
+
+  |Dark theme|Light theme|
+  |-|-|
+  |![253441973-8674066a-3aac-4b97-b35b-1b41cd53eed7](https://github.com/spyder-ide/spyder/assets/16781833/62daaa0e-f561-416f-ab04-e78269bbb3cb)|![253442282-a4e5e439-27aa-4f9f-891b-2845f889a48e](https://github.com/spyder-ide/spyder/assets/16781833/c4779466-e993-48a4-bc84-f6e2d24c0443)|
+
 * [PR: Add help info widget to show tooltips in Preferences (UX/UI) by jsbautista · Pull Request #20926 · spyder-ide/spyder (github.com)](https://github.com/spyder-ide/spyder/pull/20926)
+
+
